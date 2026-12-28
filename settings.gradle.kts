@@ -8,7 +8,7 @@
  */
 
 plugins {
-  id("com.gradle.enterprise").version("3.17.5")
+  id("com.gradle.enterprise").version("3.19.2")
 }
 
 rootProject.name = "worblehat"
